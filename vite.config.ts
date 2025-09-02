@@ -5,6 +5,11 @@ import vike from "vike/plugin";
 import { defineConfig } from "vite";
 
 export default defineConfig({
+  ssr: {
+    // Issues can be fixed by add vue-i18n to noExternal
+    // noExternal: ["vue-i18n"],
+  },
+
   plugins: [
     vike(),
     devServer({
